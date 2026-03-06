@@ -1,0 +1,8 @@
+flask
+fpdf2
+scikit-learn
+xgboost
+pandas
+numpy
+imblearn
+joblib
